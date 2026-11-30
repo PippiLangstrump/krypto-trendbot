@@ -1,16 +1,16 @@
-## 🕐 Kl 13:00 – 30/11
+## 🕐 Kl 14:00 – 30/11
 <sub>Låtsaspengar · varje bot startade med 102 291 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 546 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 553 gånger senaste körningen  
 **Bot 1 – köper bara: har 101 991 kr** – har förlorat 300 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −300 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −300 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 526 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 121 530 kr** – har tjänat 19 239 kr totalt (+18,8 %)  
-Senaste dygnet: −1 763 kr · Affärer idag: 6 · totalt: 59  
+Status: ✅ igång – kollade priserna 3 533 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 121 177 kr** – har tjänat 18 886 kr totalt (+18,5 %)  
+Senaste dygnet: −1 878 kr · Affärer idag: 6 · totalt: 59  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 004 kr  
 Sämsta affär hittills: XRP (blankat, såld) −10,0 % = −883 kr  
 Äger/blankar: ADA (blankat), AVAX (blankat), DOGE (blankat), ETH (blankat), FLOKI (blankat), SHIB (blankat), SUI (blankat), BONK (blankat), PEPE (blankat), BTC (blankat), LINK (blankat), SOL (blankat), XRP (blankat)
@@ -23,24 +23,24 @@ Sämsta just nu: SUI −0,1 % = −30 kr
 Samlar på: BNB, SUI
 
 **Bot 4 – daytradern: har 76 129 kr** – har förlorat 26 162 kr totalt (−25,6 %)  
-Senaste dygnet: −4 692 kr · Affärer senaste timmen: 0 · idag: 21 · totalt: 803 · vinstandel: 43 %  
+Senaste dygnet: −4 725 kr · Affärer senaste timmen: 0 · idag: 21 · totalt: 803 · vinstandel: 43 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 333 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −567 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 102 442 kr** – har tjänat 151 kr totalt (+0,1 %)  
-Senaste dygnet: −1 674 kr · Fördelning: Bot 1 7 %, Bot 2 73 %, Bot 3 7 %, Bot 4 6 %, Bot 6 7 % · nästa omfördelning 2026-12-03
+**Bot 5 – lagledaren (fördelar mellan de andra): har 102 221 kr** – har förlorat 70 kr totalt (−0,1 %)  
+Senaste dygnet: −1 757 kr · Fördelning: Bot 1 7 %, Bot 2 72 %, Bot 3 7 %, Bot 4 6 %, Bot 6 7 % · nästa omfördelning 2026-12-03
 
-**Bot 6 – mönsterläsaren: har 92 475 kr** – har förlorat 9 816 kr totalt (−9,6 %)  
-Senaste dygnet: −2 525 kr · öppna: 2 · avslutade: 132  
+**Bot 6 – mönsterläsaren: har 92 410 kr** – har förlorat 9 881 kr totalt (−9,7 %)  
+Senaste dygnet: −2 426 kr · öppna: 2 · avslutade: 132  
 Bästa affär: SOL (Utbrott med volym) +3,7 % = +1 222 kr  
 Sämsta affär: ETH (Utbrott med volym) −3,5 % = −1 246 kr  
 Öppna: ADA (blankat, Dubbelbotten/-topp), AVAX (blankat, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −0,5 % (75 st), Dubbelbotten/-topp −1,0 % (22 st), Trendstruktur + rekyl −1,2 % (35 st)
 
-**Bot 7 – myntjägaren: har 14 559 kr** – har förlorat 87 732 kr totalt (−85,8 %)  
-Senaste dygnet: −596 kr · lotter: 8 · månbiljetter (2x+): 1 · försäljningar: 147  
-Bästa lott just nu: AGC (bsc) 2.01x
+**Bot 7 – myntjägaren: har 14 271 kr** – har förlorat 88 020 kr totalt (−86,0 %)  
+Senaste dygnet: −1 225 kr · lotter: 8 · månbiljetter (2x+): 1 · försäljningar: 147  
+Bästa lott just nu: AGC (bsc) 2.04x
 
 **Bot 8 – kopieraren: har 9 809 kr** – har förlorat 92 482 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
@@ -50,8 +50,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 101 789 kr** – har förlorat 502 kr totalt (−0,5 %)  
-Senaste dygnet: −1 kr · öppna: ASSET (samarbete)  
+**Bot 9 – nyhetsjägaren: har 101 777 kr** – har förlorat 514 kr totalt (−0,5 %)  
+Senaste dygnet: −12 kr · öppna: ASSET (samarbete)  
 Senaste köpnyhet: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
 
 <sub>1 dollar = 10.23 kr · @PippiLangstrump</sub>
