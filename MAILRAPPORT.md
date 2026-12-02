@@ -1,16 +1,16 @@
-## 🕐 Kl 21:00 – 02/12
+## 🕐 Kl 22:00 – 02/12
 <sub>Låtsaspengar · varje bot startade med 103 427 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 539 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 547 gånger senaste körningen  
 **Bot 1 – köper bara: har 103 124 kr** – har förlorat 303 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −303 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −303 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 519 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 121 164 kr** – har tjänat 17 737 kr totalt (+17,1 %)  
-Senaste dygnet: +1 030 kr · Affärer idag: 5 · totalt: 65  
+Status: ✅ igång – kollade priserna 3 526 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 121 268 kr** – har tjänat 17 841 kr totalt (+17,2 %)  
+Senaste dygnet: +1 026 kr · Affärer idag: 5 · totalt: 65  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 026 kr  
 Sämsta affär hittills: XRP (blankat, såld) −10,0 % = −893 kr  
 Äger/blankar: ADA (blankat), AVAX (blankat), ETH (blankat), FLOKI (blankat), SHIB (blankat), SUI (blankat), BONK (blankat), PEPE (blankat), BTC (blankat), XRP (blankat), BNB (blankat), DOGE (blankat), LINK (blankat), SOL (blankat)
@@ -28,19 +28,19 @@ Bästa affär: BONK (blankat) +6,9 % = +1 348 kr
 Sämsta affär: PEPE (köpt) −1,8 % = −573 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 102 117 kr** – har förlorat 1 310 kr totalt (−1,3 %)  
-Senaste dygnet: +433 kr · Fördelning: Bot 1 7 %, Bot 2 73 %, Bot 3 7 %, Bot 4 6 %, Bot 6 7 % · nästa omfördelning 2026-12-03
+**Bot 5 – lagledaren (fördelar mellan de andra): har 102 179 kr** – har förlorat 1 248 kr totalt (−1,2 %)  
+Senaste dygnet: +417 kr · Fördelning: Bot 1 7 %, Bot 2 73 %, Bot 3 7 %, Bot 4 6 %, Bot 6 7 % · nästa omfördelning 2026-12-03
 
-**Bot 6 – mönsterläsaren: har 92 729 kr** – har förlorat 10 698 kr totalt (−10,3 %)  
-Senaste dygnet: −1 416 kr · öppna: 4 · avslutade: 143  
+**Bot 6 – mönsterläsaren: har 92 715 kr** – har förlorat 10 712 kr totalt (−10,4 %)  
+Senaste dygnet: −1 298 kr · öppna: 4 · avslutade: 143  
 Bästa affär: SOL (Utbrott med volym) +3,7 % = +1 236 kr  
 Sämsta affär: ETH (Utbrott med volym) −3,5 % = −1 260 kr  
 Öppna: DOGE (köpt, Utbrott med volym), SOL (köpt, Dubbelbotten/-topp), LINK (blankat, Utbrott med volym), ADA (blankat, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −0,6 % (76 st), Dubbelbotten/-topp −0,1 % (28 st), Trendstruktur + rekyl −0,8 % (39 st)
 
-**Bot 7 – myntjägaren: har 11 232 kr** – har förlorat 92 195 kr totalt (−89,1 %)  
-Senaste dygnet: −1 545 kr · lotter: 5 · månbiljetter (2x+): 2 · försäljningar: 158  
-Bästa lott just nu: FI (solana) 2.42x
+**Bot 7 – myntjägaren: har 11 260 kr** – har förlorat 92 167 kr totalt (−89,1 %)  
+Senaste dygnet: −1 113 kr · lotter: 5 · månbiljetter (2x+): 2 · försäljningar: 158  
+Bästa lott just nu: FI (solana) 2.46x
 
 **Bot 8 – kopieraren: har 9 918 kr** – har förlorat 93 509 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
@@ -50,8 +50,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 102 651 kr** – har förlorat 776 kr totalt (−0,8 %)  
-Senaste dygnet: −330 kr · öppna: CORE (finansiering), GT (samarbete)  
+**Bot 9 – nyhetsjägaren: har 102 673 kr** – har förlorat 754 kr totalt (−0,7 %)  
+Senaste dygnet: −45 kr · öppna: CORE (finansiering), GT (samarbete)  
 Senaste köpnyhet: Gate Partners with Singapore Gulf Bank (SGB) to Expand Banking and Digital Asset Services
 
 <sub>1 dollar = 10.34 kr · @PippiLangstrump</sub>
