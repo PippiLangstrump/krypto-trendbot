@@ -1,16 +1,16 @@
-## 🕐 Kl 23:00 – 03/12
+## 🕐 Kl 00:00 – 04/12
 <sub>Låtsaspengar · varje bot startade med 103 653 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 551 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 554 gånger senaste körningen  
 **Bot 1 – köper bara: har 103 349 kr** – har förlorat 304 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −304 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −304 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 530 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 128 281 kr** – har tjänat 24 628 kr totalt (+23,8 %)  
-Senaste dygnet: +5 856 kr · Affärer idag: 5 · totalt: 65  
+Status: ✅ igång – kollade priserna 3 533 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 127 988 kr** – har tjänat 24 335 kr totalt (+23,5 %)  
+Senaste dygnet: +5 014 kr · Affärer idag: 5 · totalt: 65  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 031 kr  
 Sämsta affär hittills: XRP (blankat, såld) −10,0 % = −895 kr  
 Äger/blankar: ADA (blankat), AVAX (blankat), FLOKI (blankat), SHIB (blankat), SUI (blankat), BONK (blankat), PEPE (blankat), XRP (blankat), LINK (blankat)
@@ -24,24 +24,24 @@ Sämsta just nu: BONK −0,2 % = −39 kr
 Samlar på: SOL, BONK, ADA, WIF
 
 **Bot 4 – daytradern: har 78 461 kr** – har förlorat 25 192 kr totalt (−24,3 %)  
-Senaste dygnet: +5 460 kr · Affärer senaste timmen: 1 · idag: 57 · totalt: 939 · vinstandel: 43 %  
+Senaste dygnet: +5 460 kr · Affärer senaste timmen: 0 · idag: 57 · totalt: 939 · vinstandel: 43 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 351 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −574 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 106 911 kr** – har tjänat 3 258 kr totalt (+3,1 %)  
-Senaste dygnet: +3 917 kr · Fördelning: Bot 1 8 %, Bot 2 59 %, Bot 3 8 %, Bot 4 8 %, Bot 6 17 % · nästa omfördelning 2026-12-10
+**Bot 5 – lagledaren (fördelar mellan de andra): har 106 752 kr** – har tjänat 3 099 kr totalt (+3,0 %)  
+Senaste dygnet: +3 622 kr · Fördelning: Bot 1 8 %, Bot 2 59 %, Bot 3 8 %, Bot 4 8 %, Bot 6 17 % · nästa omfördelning 2026-12-10
 
-**Bot 6 – mönsterläsaren: har 93 787 kr** – har förlorat 9 866 kr totalt (−9,5 %)  
-Senaste dygnet: +1 088 kr · öppna: 4 · avslutade: 163  
+**Bot 6 – mönsterläsaren: har 93 707 kr** – har förlorat 9 946 kr totalt (−9,6 %)  
+Senaste dygnet: +787 kr · öppna: 4 · avslutade: 163  
 Bästa affär: SOL (Utbrott med volym) +4,4 % = +1 546 kr  
 Sämsta affär: ETH (Utbrott med volym) −3,5 % = −1 263 kr  
 Öppna: ADA (blankat, Trendstruktur + rekyl), BNB (blankat, Trendstruktur + rekyl), BTC (blankat, Trendstruktur + rekyl), XRP (blankat, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −0,2 % (91 st), Dubbelbotten/-topp −0,5 % (29 st), Trendstruktur + rekyl −1,7 % (43 st)
 
-**Bot 7 – myntjägaren: har 8 908 kr** – har förlorat 94 745 kr totalt (−91,4 %)  
-Senaste dygnet: −2 818 kr · lotter: 4 · månbiljetter (2x+): 1 · försäljningar: 160  
-Bästa lott just nu: AGC (bsc) 1.70x
+**Bot 7 – myntjägaren: har 8 955 kr** – har förlorat 94 698 kr totalt (−91,4 %)  
+Senaste dygnet: −2 836 kr · lotter: 4 · månbiljetter (2x+): 1 · försäljningar: 160  
+Bästa lott just nu: AGC (bsc) 1.71x
 
 **Bot 8 – kopieraren: har 9 939 kr** – har förlorat 93 714 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
@@ -51,8 +51,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 102 544 kr** – har förlorat 1 109 kr totalt (−1,1 %)  
-Senaste dygnet: −338 kr · öppna: GT (samarbete)  
+**Bot 9 – nyhetsjägaren: har 102 559 kr** – har förlorat 1 094 kr totalt (−1,1 %)  
+Senaste dygnet: −374 kr · öppna: GT (samarbete)  
 Senaste köpnyhet: Gate Partners with Singapore Gulf Bank (SGB) to Expand Banking and Digital Asset Services
 
 <sub>1 dollar = 10.37 kr · @PippiLangstrump</sub>
