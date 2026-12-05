@@ -1,13 +1,13 @@
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-05 19:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-05 20:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **13 402.72 USDT** (+34.03%) |
-| Köp & håll samma tid | -33.73% |
+| Kapital | **13 380.07 USDT** (+33.80%) |
+| Köp & håll samma tid | -33.31% |
 | Avslutade affärer | 66 (77 % vinster) |
 | Snitt per affär | +6.28% |
 | Bästa | +19.12% BNBUSDT |
@@ -18,7 +18,7 @@ Spärrade p.g.a. nyheter: BTCUSDT, PEPEUSDT, BONKUSDT, AVAXUSDT, ETHUSDT
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BNBUSDT | Kort | 930.61 | +1.60% |
-| DOGEUSDT | Kort | 846.12 | +6.26% |
-| SOLUSDT | Kort | 878.62 | +1.95% |
-| WIFUSDT | Kort | 759.78 | +0.99% |
+| BNBUSDT | Kort | 930.61 | +1.32% |
+| DOGEUSDT | Kort | 846.12 | +6.05% |
+| SOLUSDT | Kort | 878.62 | +1.38% |
+| WIFUSDT | Kort | 759.78 | -0.74% |
