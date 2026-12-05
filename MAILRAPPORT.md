@@ -1,24 +1,24 @@
-## 🕐 Kl 17:00 – 05/12
+## 🕐 Kl 18:00 – 05/12
 <sub>Låtsaspengar · varje bot startade med 104 027 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 554 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 552 gånger senaste körningen  
 **Bot 1 – köper bara: har 103 722 kr** – har förlorat 305 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −305 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −305 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 534 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 140 755 kr** – har tjänat 36 728 kr totalt (+35,3 %)  
-Senaste dygnet: +9 237 kr · Affärer idag: 8 · totalt: 70  
+Status: ✅ igång – kollade priserna 3 530 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 139 867 kr** – har tjänat 35 840 kr totalt (+34,5 %)  
+Senaste dygnet: +8 666 kr · Affärer idag: 8 · totalt: 70  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 038 kr  
 Sämsta affär hittills: XRP (blankat, såld) −10,0 % = −898 kr  
 Äger/blankar: BNB (blankat), DOGE (blankat), SOL (blankat), WIF (blankat)
 
 Musk-skydd (blankas inte): BTC  
 
-**Bot 3 – samlar funding (neutral): har 102 082 kr** – har förlorat 1 945 kr totalt (−1,9 %)  
-Senaste dygnet: −161 kr · Affärer idag: 5 · totalt: 33 · Insamlat: +85 kr  
+**Bot 3 – samlar funding (neutral): har 102 081 kr** – har förlorat 1 946 kr totalt (−1,9 %)  
+Senaste dygnet: −163 kr · Affärer idag: 5 · totalt: 33 · Insamlat: +84 kr  
 Bästa just nu: BNB −0,1 % = −30 kr  
 Sämsta just nu: SOL −0,1 % = −33 kr  
 Samlar på: BNB, DOGE, SOL
@@ -29,18 +29,18 @@ Bästa affär: BONK (blankat) +6,9 % = +1 356 kr
 Sämsta affär: PEPE (köpt) −1,8 % = −576 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 114 868 kr** – har tjänat 10 841 kr totalt (+10,4 %)  
-Senaste dygnet: +6 128 kr · Fördelning: Bot 1 7 %, Bot 2 60 %, Bot 3 7 %, Bot 4 7 %, Bot 6 18 % · nästa omfördelning 2026-12-10
+**Bot 5 – lagledaren (fördelar mellan de andra): har 114 268 kr** – har tjänat 10 241 kr totalt (+9,8 %)  
+Senaste dygnet: +5 669 kr · Fördelning: Bot 1 7 %, Bot 2 60 %, Bot 3 7 %, Bot 4 7 %, Bot 6 18 % · nästa omfördelning 2026-12-10
 
-**Bot 6 – mönsterläsaren: har 106 156 kr** – har tjänat 2 129 kr totalt (+2,0 %)  
-Senaste dygnet: +9 821 kr · öppna: 1 · avslutade: 177  
+**Bot 6 – mönsterläsaren: har 105 315 kr** – har tjänat 1 288 kr totalt (+1,2 %)  
+Senaste dygnet: +8 998 kr · öppna: 1 · avslutade: 177  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 035 kr  
 Sämsta affär: DOGE (Utbrott med volym) −5,8 % = −2 513 kr  
 Öppna: BNB (blankat, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym +1,8 % (100 st), Dubbelbotten/-topp −0,5 % (29 st), Trendstruktur + rekyl +2,8 % (48 st)
 
-**Bot 7 – myntjägaren: har 5 432 kr** – har förlorat 98 595 kr totalt (−94,8 %)  
-Senaste dygnet: −1 672 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 5 439 kr** – har förlorat 98 588 kr totalt (−94,8 %)  
+Senaste dygnet: −1 576 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.38x
 
 **Bot 8 – kopieraren: har 9 975 kr** – har förlorat 94 052 kr totalt (−90,4 %)  
@@ -51,8 +51,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 102 414 kr** – har förlorat 1 613 kr totalt (−1,6 %)  
-Senaste dygnet: −368 kr · öppna: ESP (lansering)  
+**Bot 9 – nyhetsjägaren: har 102 515 kr** – har förlorat 1 512 kr totalt (−1,5 %)  
+Senaste dygnet: −285 kr · öppna: ESP (lansering)  
 Senaste köpnyhet: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction
 
 <sub>1 dollar = 10.40 kr · @PippiLangstrump</sub>
