@@ -6,14 +6,14 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-06 14:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-06 15:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
 | | |
 |---|---|
 | Kapital | **9 970.68 USDT** (-0.29%) |
-| Köp & håll samma tid | -28.27% |
+| Köp & håll samma tid | -27.60% |
 | Avslutade affärer | 1 (0 % vinster) |
 | Snitt per affär | -2.76% |
 | Bästa | -2.76% PEPEUSDT |
@@ -28,14 +28,14 @@ Spärrade p.g.a. nyheter: BTCUSDT
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-06 14:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-06 15:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 808.95 USDT** (+28.09%) |
-| Köp & håll samma tid | -28.23% |
+| Kapital | **12 722.14 USDT** (+27.22%) |
+| Köp & håll samma tid | -27.58% |
 | Avslutade affärer | 67 (76 % vinster) |
 | Snitt per affär | +6.10% |
 | Bästa | +19.12% BNBUSDT |
@@ -46,13 +46,13 @@ Spärrade p.g.a. nyheter: BTCUSDT
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BNBUSDT | Kort | 930.61 | -5.43% |
-| DOGEUSDT | Kort | 846.12 | -2.89% |
-| SOLUSDT | Kort | 878.62 | -6.53% |
-| WIFUSDT | Kort | 358.29 | -9.15% |
-| ADAUSDT | Kort | 954.09 | -3.49% |
-| FLOKIUSDT | Kort | 1 014.85 | -7.47% |
-| LINKUSDT | Kort | 1 025.46 | -3.75% |
+| BNBUSDT | Kort | 930.61 | -6.18% |
+| DOGEUSDT | Kort | 846.12 | -4.57% |
+| SOLUSDT | Kort | 878.62 | -7.61% |
+| WIFUSDT | Kort | 358.29 | -10.27% |
+| ADAUSDT | Kort | 954.09 | -5.69% |
+| FLOKIUSDT | Kort | 1 014.85 | -7.54% |
+| LINKUSDT | Kort | 1 025.46 | -4.94% |
 | SHIBUSDT | Kort | 958.83 | -7.39% |
-| SUIUSDT | Kort | 873.53 | -5.37% |
-| XRPUSDT | Kort | 969.74 | -4.64% |
+| SUIUSDT | Kort | 873.53 | -6.44% |
+| XRPUSDT | Kort | 969.74 | -5.54% |
