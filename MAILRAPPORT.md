@@ -1,4 +1,4 @@
-## 🕐 Kl 15:00 – 06/12
+## 🕐 Kl 16:00 – 06/12
 <sub>Låtsaspengar · varje bot startade med 104 027 kr</sub>
 
 Status: ✅ igång – kollade priserna 3 553 gånger senaste körningen  
@@ -8,9 +8,9 @@ Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −305 kr
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −305 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 531 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 133 689 kr** – har tjänat 29 662 kr totalt (+28,5 %)  
-Senaste dygnet: −6 686 kr · Affärer idag: 7 · totalt: 77  
+Status: ✅ igång – kollade priserna 3 534 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 133 300 kr** – har tjänat 29 273 kr totalt (+28,1 %)  
+Senaste dygnet: −6 953 kr · Affärer idag: 7 · totalt: 77  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 038 kr  
 Sämsta affär hittills: XRP (blankat, såld) −10,0 % = −898 kr  
 Äger/blankar: BNB (blankat), DOGE (blankat), SOL (blankat), WIF (blankat), ADA (blankat), FLOKI (blankat), LINK (blankat), SHIB (blankat), SUI (blankat), XRP (blankat)
@@ -23,24 +23,24 @@ Bästa just nu: LINK −0,1 % = −32 kr
 Sämsta just nu: LINK −0,1 % = −32 kr  
 Samlar på: LINK
 
-**Bot 4 – daytradern: har 74 955 kr** – har förlorat 29 072 kr totalt (−27,9 %)  
-Senaste dygnet: +1 884 kr · Affärer senaste timmen: 3 · idag: 23 · totalt: 1036 · vinstandel: 43 %  
+**Bot 4 – daytradern: har 75 315 kr** – har förlorat 28 712 kr totalt (−27,6 %)  
+Senaste dygnet: +2 244 kr · Affärer senaste timmen: 1 · idag: 25 · totalt: 1038 · vinstandel: 43 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 356 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −576 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 109 824 kr** – har tjänat 5 797 kr totalt (+5,6 %)  
-Senaste dygnet: −5 101 kr · Fördelning: Bot 1 8 %, Bot 2 60 %, Bot 3 8 %, Bot 4 8 %, Bot 6 17 % · nästa omfördelning 2026-12-10
+**Bot 5 – lagledaren (fördelar mellan de andra): har 110 168 kr** – har tjänat 6 141 kr totalt (+5,9 %)  
+Senaste dygnet: −4 262 kr · Fördelning: Bot 1 8 %, Bot 2 60 %, Bot 3 8 %, Bot 4 8 %, Bot 6 17 % · nästa omfördelning 2026-12-10
 
-**Bot 6 – mönsterläsaren: har 97 007 kr** – har förlorat 7 020 kr totalt (−6,7 %)  
-Senaste dygnet: −10 323 kr · öppna: 1 · avslutade: 181  
+**Bot 6 – mönsterläsaren: har 99 567 kr** – har förlorat 4 460 kr totalt (−4,3 %)  
+Senaste dygnet: −6 124 kr · öppna: 2 · avslutade: 182  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 035 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 625 kr  
-Öppna: LINK (blankat, Trendstruktur + rekyl)  
-Mönstrens betyg (lärt sig hittills): Utbrott med volym +0,4 % (101 st), Dubbelbotten/-topp −0,5 % (29 st), Trendstruktur + rekyl −1,8 % (51 st)
+Öppna: LINK (blankat, Trendstruktur + rekyl), PEPE (köpt, Utbrott med volym)  
+Mönstrens betyg (lärt sig hittills): Utbrott med volym +1,8 % (102 st), Dubbelbotten/-topp −0,5 % (29 st), Trendstruktur + rekyl −1,1 % (51 st)
 
-**Bot 7 – myntjägaren: har 5 610 kr** – har förlorat 98 417 kr totalt (−94,6 %)  
-Senaste dygnet: +100 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 5 617 kr** – har förlorat 98 410 kr totalt (−94,6 %)  
+Senaste dygnet: +151 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.36x
 
 **Bot 8 – kopieraren: har 9 975 kr** – har förlorat 94 052 kr totalt (−90,4 %)  
@@ -51,8 +51,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 102 930 kr** – har förlorat 1 097 kr totalt (−1,1 %)  
-Senaste dygnet: +517 kr · öppna: ESP (lansering)  
+**Bot 9 – nyhetsjägaren: har 103 053 kr** – har förlorat 974 kr totalt (−0,9 %)  
+Senaste dygnet: +611 kr · öppna: ESP (lansering)  
 Senaste köpnyhet: Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction
 
 <sub>1 dollar = 10.40 kr · @PippiLangstrump</sub>
