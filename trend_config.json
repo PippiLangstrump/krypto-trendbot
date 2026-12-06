@@ -6,6 +6,13 @@
     "Bot 1 har f\u00f6rb\u00e4ttrats: nya regler (perioder 5/10/20/40 dagar, insats 3.5\u2030/dag, min \u00e4ndring 6 %). Sharpe hela perioden 1.09 \u2192 1.22, senaste \u00e5ret 0.07 \u2192 0.24.",
     "Bot 2 har f\u00f6rb\u00e4ttrats: nya regler (perioder 7/14/28/56 dagar, insats 3.5\u2030/dag, min \u00e4ndring 3 %). Sharpe hela perioden 0.59 \u2192 0.76, senaste \u00e5ret 0.65 \u2192 0.82."
    ]
+  },
+  {
+   "ts": 1796551282023,
+   "notes": [
+    "Bot 1: testade 30 varianter - ingen var tydligt b\u00e4ttre \u00f6verallt, beh\u00e5ller nuvarande regler (senaste \u00e5ret -11.51%, hela perioden +295.25%).",
+    "Bot 2: testade 30 varianter - ingen var tydligt b\u00e4ttre \u00f6verallt, beh\u00e5ller nuvarande regler (senaste \u00e5ret +46.68%, hela perioden +368.42%). Live sedan f\u00f6rra \u00e4ndringen: +31.60%."
+   ]
   }
  ],
  "long": {
