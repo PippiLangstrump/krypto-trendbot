@@ -6,14 +6,14 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-07 09:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-07 10:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
 | | |
 |---|---|
 | Kapital | **9 970.68 USDT** (-0.29%) |
-| Köp & håll samma tid | -25.65% |
+| Köp & håll samma tid | -26.39% |
 | Avslutade affärer | 1 (0 % vinster) |
 | Snitt per affär | -2.76% |
 | Bästa | -2.76% PEPEUSDT |
@@ -27,14 +27,14 @@ Rädsla/girighet: **6** (Extreme Fear)
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-07 09:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-07 10:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 322.08 USDT** (+23.22%) |
-| Köp & håll samma tid | -25.62% |
+| Kapital | **12 432.41 USDT** (+24.32%) |
+| Köp & håll samma tid | -26.34% |
 | Avslutade affärer | 70 (73 % vinster) |
 | Snitt per affär | +5.31% |
 | Bästa | +19.12% BNBUSDT |
@@ -45,15 +45,15 @@ Spärrade p.g.a. nyheter: FLOKIUSDT, SHIBUSDT
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BNBUSDT | Kort | 930.61 | -7.81% |
-| DOGEUSDT | Kort | 846.12 | -7.41% |
-| SOLUSDT | Kort | 878.62 | -9.48% |
-| ADAUSDT | Kort | 954.09 | -7.74% |
-| LINKUSDT | Kort | 1 025.46 | -6.05% |
-| SUIUSDT | Kort | 873.53 | -6.92% |
-| XRPUSDT | Kort | 969.74 | -9.98% |
-| AVAXUSDT | Kort | 889.90 | -2.44% |
-| BONKUSDT | Kort | 783.11 | -7.54% |
-| BTCUSDT | Kort | 1 014.63 | -4.19% |
-| ETHUSDT | Kort | 1 031.80 | -5.16% |
-| WIFUSDT | Kort | 399.99 | +1.05% |
+| BNBUSDT | Kort | 930.61 | -6.34% |
+| DOGEUSDT | Kort | 846.12 | -7.04% |
+| SOLUSDT | Kort | 878.62 | -8.40% |
+| ADAUSDT | Kort | 954.09 | -7.49% |
+| LINKUSDT | Kort | 1 025.46 | -5.25% |
+| SUIUSDT | Kort | 873.53 | -6.00% |
+| XRPUSDT | Kort | 969.74 | -8.83% |
+| AVAXUSDT | Kort | 889.90 | -1.61% |
+| BONKUSDT | Kort | 783.11 | -4.87% |
+| BTCUSDT | Kort | 1 014.63 | -3.21% |
+| ETHUSDT | Kort | 1 031.80 | -3.82% |
+| WIFUSDT | Kort | 399.99 | +1.60% |
