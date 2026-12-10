@@ -1,16 +1,16 @@
-## 🕐 Kl 08:00 – 10/12
+## 🕐 Kl 09:00 – 10/12
 <sub>Låtsaspengar · varje bot startade med 103 336 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 494 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 484 gånger senaste körningen  
 **Bot 1 – köper bara: har 103 033 kr** – har förlorat 303 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −303 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −303 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 473 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 128 876 kr** – har tjänat 25 540 kr totalt (+24,7 %)  
-Senaste dygnet: −3 394 kr · Affärer idag: 17 · totalt: 97  
+Status: ✅ igång – kollade priserna 3 464 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 128 709 kr** – har tjänat 25 373 kr totalt (+24,6 %)  
+Senaste dygnet: −2 565 kr · Affärer idag: 17 · totalt: 97  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 025 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 288 kr  
 Äger/blankar: BNB (blankat), DOGE (blankat), LINK (blankat), AVAX (blankat), BONK (blankat), ETH (blankat), WIF (blankat), FLOKI (blankat), SHIB (blankat), XRP (blankat)
@@ -23,24 +23,24 @@ Bästa just nu: ADA −0,1 % = −26 kr
 Sämsta just nu: ADA −0,1 % = −26 kr  
 Samlar på: ADA
 
-**Bot 4 – daytradern: har 69 472 kr** – har förlorat 33 864 kr totalt (−32,8 %)  
-Senaste dygnet: −2 630 kr · Affärer senaste timmen: 0 · idag: 0 · totalt: 1144 · vinstandel: 42 %  
+**Bot 4 – daytradern: har 69 341 kr** – har förlorat 33 995 kr totalt (−32,9 %)  
+Senaste dygnet: −2 660 kr · Affärer senaste timmen: 1 · idag: 1 · totalt: 1145 · vinstandel: 42 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 347 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −573 kr  
-Öppna just nu: WIF (blankat), SUI (köpt), DOGE (köpt), LINK (köpt)
+Öppna just nu: SUI (köpt), DOGE (köpt), LINK (köpt), PEPE (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 106 993 kr** – har tjänat 3 657 kr totalt (+3,5 %)  
-Senaste dygnet: −2 431 kr · Fördelning: Bot 1 8 %, Bot 2 59 %, Bot 3 8 %, Bot 4 7 %, Bot 6 18 % · nästa omfördelning 2026-12-10
+**Bot 5 – lagledaren (fördelar mellan de andra): har 106 896 kr** – har tjänat 3 560 kr totalt (+3,4 %)  
+Senaste dygnet: −1 747 kr · Fördelning: Bot 1 8 %, Bot 2 59 %, Bot 3 8 %, Bot 4 7 %, Bot 6 18 % · nästa omfördelning 2026-12-10
 
 **Bot 6 – mönsterläsaren: har 98 402 kr** – har förlorat 4 934 kr totalt (−4,8 %)  
-Senaste dygnet: −1 810 kr · öppna: 1 · avslutade: 199  
+Senaste dygnet: −1 541 kr · öppna: 1 · avslutade: 199  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 015 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 607 kr  
 Öppna: ADA (köpt, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −0,3 % (109 st), Dubbelbotten/-topp −0,9 % (34 st), Trendstruktur + rekyl +0,0 % (56 st)
 
 **Bot 7 – myntjägaren: har 5 351 kr** – har förlorat 97 985 kr totalt (−94,8 %)  
-Senaste dygnet: −89 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+Senaste dygnet: −105 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.28x
 
 **Bot 8 – kopieraren: har 9 909 kr** – har förlorat 93 427 kr totalt (−90,4 %)  
@@ -51,8 +51,8 @@ Resultat per trader: Decu −7,1 %, Trunoest −22,4 %, Kadenox −24,3 %, Cente
 Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725  
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
-**Bot 9 – nyhetsjägaren: har 102 857 kr** – har förlorat 479 kr totalt (−0,5 %)  
-Senaste dygnet: +1 kr · öppna: HOME (lansering), ZIG (samarbete)  
+**Bot 9 – nyhetsjägaren: har 102 862 kr** – har förlorat 474 kr totalt (−0,5 %)  
+Senaste dygnet: +29 kr · öppna: HOME (lansering), ZIG (samarbete)  
 Senaste köpnyhet: ZIG Finance partners with Oversee Pay and Able Finance to expand Earn products
 
 <sub>1 dollar = 10.33 kr · @PippiLangstrump</sub>
