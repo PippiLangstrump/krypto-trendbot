@@ -1,13 +1,13 @@
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-14 06:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-14 07:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 441.70 USDT** (+24.42%) |
-| Köp & håll samma tid | -28.39% |
+| Kapital | **12 483.73 USDT** (+24.84%) |
+| Köp & håll samma tid | -28.68% |
 | Avslutade affärer | 95 (57 % vinster) |
 | Snitt per affär | +2.97% |
 | Bästa | +19.12% BNBUSDT |
@@ -18,16 +18,16 @@ Spärrade p.g.a. nyheter: SOLUSDT
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BNBUSDT | Kort | 1 022.80 | -1.18% |
-| DOGEUSDT | Kort | 822.62 | -2.56% |
-| LINKUSDT | Kort | 1 037.03 | -1.42% |
-| AVAXUSDT | Kort | 534.03 | -3.20% |
-| BONKUSDT | Kort | 769.03 | -1.66% |
-| ETHUSDT | Kort | 550.44 | -3.10% |
-| WIFUSDT | Kort | 798.22 | +6.10% |
-| FLOKIUSDT | Kort | 1 077.19 | -0.76% |
-| SHIBUSDT | Kort | 533.13 | -1.16% |
-| XRPUSDT | Kort | 561.11 | +1.14% |
-| ADAUSDT | Kort | 1 093.41 | -0.95% |
-| BTCUSDT | Kort | 511.20 | -1.14% |
-| SUIUSDT | Kort | 1 032.87 | -0.95% |
+| BNBUSDT | Kort | 1 022.80 | -1.14% |
+| DOGEUSDT | Kort | 822.62 | -2.14% |
+| LINKUSDT | Kort | 1 037.03 | -1.02% |
+| AVAXUSDT | Kort | 534.03 | -2.55% |
+| BONKUSDT | Kort | 769.03 | -1.12% |
+| ETHUSDT | Kort | 550.44 | -3.22% |
+| WIFUSDT | Kort | 798.22 | +6.99% |
+| FLOKIUSDT | Kort | 1 077.19 | -0.48% |
+| SHIBUSDT | Kort | 533.13 | -0.55% |
+| XRPUSDT | Kort | 561.11 | +1.48% |
+| ADAUSDT | Kort | 1 093.41 | -0.46% |
+| BTCUSDT | Kort | 511.20 | -0.81% |
+| SUIUSDT | Kort | 1 032.87 | -0.50% |
