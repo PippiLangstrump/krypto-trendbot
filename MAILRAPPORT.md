@@ -1,16 +1,16 @@
-## 🕐 Kl 10:00 – 15/12
+## 🕐 Kl 11:00 – 15/12
 <sub>Låtsaspengar · varje bot startade med 104 998 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 550 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 551 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 690 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 528 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 138 106 kr** – har tjänat 33 108 kr totalt (+31,5 %)  
-Senaste dygnet: +6 114 kr · Affärer idag: 1 · totalt: 109  
+Status: ✅ igång – kollade priserna 3 531 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 137 237 kr** – har tjänat 32 239 kr totalt (+30,7 %)  
+Senaste dygnet: +5 454 kr · Affärer idag: 1 · totalt: 109  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 057 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 308 kr  
 Äger/blankar: BNB (blankat), DOGE (blankat), LINK (blankat), AVAX (blankat), BONK (blankat), ETH (blankat), WIF (blankat), FLOKI (blankat), SHIB (blankat), XRP (blankat), ADA (blankat), BTC (blankat), SUI (blankat), PEPE (blankat)
@@ -22,24 +22,24 @@ Bästa just nu: BNB −0,1 % = −31 kr
 Sämsta just nu: BNB −0,1 % = −31 kr  
 Samlar på: BNB
 
-**Bot 4 – daytradern: har 60 584 kr** – har förlorat 44 414 kr totalt (−42,3 %)  
-Senaste dygnet: −1 728 kr · Affärer senaste timmen: 6 · idag: 21 · totalt: 1300 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 60 609 kr** – har förlorat 44 389 kr totalt (−42,3 %)  
+Senaste dygnet: −1 484 kr · Affärer senaste timmen: 2 · idag: 23 · totalt: 1302 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 368 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: DOGE (blankat), WIF (blankat), FLOKI (köpt), SHIB (köpt), ADA (köpt)
+Öppna just nu: FLOKI (köpt), SHIB (köpt), ADA (köpt), DOGE (köpt), LINK (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 106 306 kr** – har tjänat 1 308 kr totalt (+1,2 %)  
-Senaste dygnet: +1 093 kr · Fördelning: Bot 1 20 %, Bot 2 21 %, Bot 3 20 %, Bot 4 18 %, Bot 6 20 % · nästa omfördelning 2026-12-17
+**Bot 5 – lagledaren (fördelar mellan de andra): har 106 060 kr** – har tjänat 1 062 kr totalt (+1,0 %)  
+Senaste dygnet: +782 kr · Fördelning: Bot 1 20 %, Bot 2 21 %, Bot 3 20 %, Bot 4 18 %, Bot 6 20 % · nästa omfördelning 2026-12-17
 
-**Bot 6 – mönsterläsaren: har 97 634 kr** – har förlorat 7 364 kr totalt (−7,0 %)  
-Senaste dygnet: +2 374 kr · öppna: 4 · avslutade: 241  
+**Bot 6 – mönsterläsaren: har 97 130 kr** – har förlorat 7 868 kr totalt (−7,5 %)  
+Senaste dygnet: +1 994 kr · öppna: 4 · avslutade: 241  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 063 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 649 kr  
 Öppna: SOL (blankat, Utbrott med volym), ETH (blankat, Utbrott med volym), SUI (blankat, Utbrott med volym), BTC (blankat, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym +1,2 % (125 st), Dubbelbotten/-topp −0,6 % (46 st), Trendstruktur + rekyl +0,4 % (70 st)
 
-**Bot 7 – myntjägaren: har 5 674 kr** – har förlorat 99 324 kr totalt (−94,6 %)  
-Senaste dygnet: +222 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 5 687 kr** – har förlorat 99 311 kr totalt (−94,6 %)  
+Senaste dygnet: +240 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.36x
 
 **Bot 8 – kopieraren: har 10 068 kr** – har förlorat 94 930 kr totalt (−90,4 %)  
@@ -51,7 +51,7 @@ Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
 **Bot 9 – nyhetsjägaren: har 103 710 kr** – har förlorat 1 288 kr totalt (−1,2 %)  
-Senaste dygnet: −170 kr · öppna: JST (etf)  
+Senaste dygnet: −157 kr · öppna: JST (etf)  
 Senaste köpnyhet: Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch
 
 <sub>1 dollar = 10.50 kr · @PippiLangstrump</sub>
