@@ -6,14 +6,14 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-15 02:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-15 03:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
 | | |
 |---|---|
 | Kapital | **9 970.68 USDT** (-0.29%) |
-| Köp & håll samma tid | -32.54% |
+| Köp & håll samma tid | -32.53% |
 | Avslutade affärer | 1 (0 % vinster) |
 | Snitt per affär | -2.76% |
 | Bästa | -2.76% PEPEUSDT |
@@ -28,14 +28,14 @@ Spärrade p.g.a. nyheter: SOLUSDT
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-15 02:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-15 03:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **13 069.49 USDT** (+30.69%) |
-| Köp & håll samma tid | -32.51% |
+| Kapital | **13 058.01 USDT** (+30.58%) |
+| Köp & håll samma tid | -32.48% |
 | Avslutade affärer | 95 (57 % vinster) |
 | Snitt per affär | +2.97% |
 | Bästa | +19.12% BNBUSDT |
@@ -46,17 +46,17 @@ Spärrade p.g.a. nyheter: SOLUSDT
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BNBUSDT | Kort | 1 022.80 | +2.00% |
-| DOGEUSDT | Kort | 822.62 | +2.91% |
-| LINKUSDT | Kort | 1 037.03 | +5.40% |
-| AVAXUSDT | Kort | 1 019.24 | +1.59% |
-| BONKUSDT | Kort | 769.03 | +4.77% |
-| ETHUSDT | Kort | 550.44 | +3.98% |
-| WIFUSDT | Kort | 798.22 | +15.83% |
-| FLOKIUSDT | Kort | 1 077.19 | +4.53% |
+| BNBUSDT | Kort | 1 022.80 | +1.94% |
+| DOGEUSDT | Kort | 822.62 | +2.83% |
+| LINKUSDT | Kort | 1 037.03 | +4.90% |
+| AVAXUSDT | Kort | 1 019.24 | +1.21% |
+| BONKUSDT | Kort | 769.03 | +5.30% |
+| ETHUSDT | Kort | 550.44 | +4.07% |
+| WIFUSDT | Kort | 798.22 | +15.18% |
+| FLOKIUSDT | Kort | 1 077.19 | +4.18% |
 | SHIBUSDT | Kort | 533.13 | +4.35% |
-| XRPUSDT | Kort | 561.11 | +5.75% |
-| ADAUSDT | Kort | 1 093.41 | +5.32% |
-| BTCUSDT | Kort | 511.20 | +3.61% |
-| SUIUSDT | Kort | 1 032.87 | +6.07% |
+| XRPUSDT | Kort | 561.11 | +6.63% |
+| ADAUSDT | Kort | 1 093.41 | +5.16% |
+| BTCUSDT | Kort | 511.20 | +3.75% |
+| SUIUSDT | Kort | 1 032.87 | +6.00% |
 | PEPEUSDT | Kort | 684.26 | +0.52% |
