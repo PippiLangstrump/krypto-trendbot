@@ -1,6 +1,6 @@
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 11:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 12:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 

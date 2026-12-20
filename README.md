@@ -6,7 +6,7 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 11:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 12:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
@@ -27,14 +27,14 @@ Rädsla/girighet: **13** (Extreme Fear)
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 11:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 12:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 017.83 USDT** (+20.18%) |
-| Köp & håll samma tid | -25.55% |
+| Kapital | **12 015.37 USDT** (+20.15%) |
+| Köp & håll samma tid | -25.56% |
 | Avslutade affärer | 118 (48 % vinster) |
 | Snitt per affär | +1.67% |
 | Bästa | +19.12% BNBUSDT |
@@ -44,7 +44,7 @@ Rädsla/girighet: **13** (Extreme Fear)
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BTCUSDT | Kort | 502.84 | -1.34% |
+| BTCUSDT | Kort | 502.84 | -1.33% |
 | PEPEUSDT | Lång | 406.99 | +8.46% |
 | BONKUSDT | Lång | 460.34 | -1.99% |
-| FLOKIUSDT | Lång | 511.23 | -1.96% |
+| FLOKIUSDT | Lång | 511.23 | -2.45% |
