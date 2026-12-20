@@ -6,14 +6,14 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 15:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 16:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
 | | |
 |---|---|
 | Kapital | **9 970.68 USDT** (-0.29%) |
-| Köp & håll samma tid | -26.04% |
+| Köp & håll samma tid | -25.83% |
 | Avslutade affärer | 1 (0 % vinster) |
 | Snitt per affär | -2.76% |
 | Bästa | -2.76% PEPEUSDT |
@@ -27,14 +27,14 @@ Rädsla/girighet: **13** (Extreme Fear)
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 15:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-20 16:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 011.93 USDT** (+20.12%) |
-| Köp & håll samma tid | -26.03% |
+| Kapital | **12 013.67 USDT** (+20.14%) |
+| Köp & håll samma tid | -25.78% |
 | Avslutade affärer | 118 (48 % vinster) |
 | Snitt per affär | +1.67% |
 | Bästa | +19.12% BNBUSDT |
@@ -44,7 +44,7 @@ Rädsla/girighet: **13** (Extreme Fear)
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BTCUSDT | Kort | 502.84 | -1.05% |
-| PEPEUSDT | Lång | 406.99 | +7.66% |
-| BONKUSDT | Lång | 460.34 | -2.48% |
-| FLOKIUSDT | Lång | 511.23 | -2.33% |
+| BTCUSDT | Kort | 502.84 | -1.89% |
+| PEPEUSDT | Lång | 406.99 | +8.19% |
+| BONKUSDT | Lång | 460.34 | -1.99% |
+| FLOKIUSDT | Lång | 511.23 | -2.02% |
