@@ -1,4 +1,4 @@
-## 🕐 Kl 07:00 – 21/12
+## 🕐 Kl 08:00 – 21/12
 <sub>Låtsaspengar · varje bot startade med 105 409 kr</sub>
 
 Status: ✅ igång – kollade priserna 3 549 gånger senaste körningen  
@@ -9,8 +9,8 @@ Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −309 kr
 Äger/blankar: inget – väntar på bättre läge
 
 Status: ✅ igång – kollade priserna 3 528 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 126 558 kr** – har tjänat 21 149 kr totalt (+20,1 %)  
-Senaste dygnet: −278 kr · Affärer idag: 3 · totalt: 123  
+**Bot 2 – köper och blankar: har 126 540 kr** – har tjänat 21 131 kr totalt (+20,0 %)  
+Senaste dygnet: −261 kr · Affärer idag: 3 · totalt: 123  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 065 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 314 kr  
 Äger/blankar: BTC (blankat), PEPE (köpt), SHIB (blankat)
@@ -22,25 +22,25 @@ Bästa just nu: BNB −0,0 % = −11 kr
 Sämsta just nu: LINK −0,1 % = −32 kr  
 Samlar på: BNB, ADA, DOGE, LINK
 
-**Bot 4 – daytradern: har 57 661 kr** – har förlorat 47 748 kr totalt (−45,3 %)  
-Senaste dygnet: −1 854 kr · Affärer senaste timmen: 2 · idag: 16 · totalt: 1494 · vinstandel: 42 %  
+**Bot 4 – daytradern: har 57 342 kr** – har förlorat 48 067 kr totalt (−45,6 %)  
+Senaste dygnet: −1 790 kr · Affärer senaste timmen: 5 · idag: 21 · totalt: 1499 · vinstandel: 42 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 374 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −584 kr  
-Öppna just nu: BTC (blankat), FLOKI (blankat), WIF (blankat)
+Öppna just nu: ETH (köpt), BNB (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 103 480 kr** – har förlorat 1 929 kr totalt (−1,8 %)  
-Senaste dygnet: −902 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-24
+**Bot 5 – lagledaren (fördelar mellan de andra): har 103 305 kr** – har förlorat 2 104 kr totalt (−2,0 %)  
+Senaste dygnet: −951 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-24
 
-**Bot 6 – mönsterläsaren: har 98 475 kr** – har förlorat 6 934 kr totalt (−6,6 %)  
-Senaste dygnet: −1 006 kr · öppna: 4 · avslutade: 280  
+**Bot 6 – mönsterläsaren: har 98 184 kr** – har förlorat 7 225 kr totalt (−6,9 %)  
+Senaste dygnet: −1 178 kr · öppna: 4 · avslutade: 280  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 075 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 660 kr  
 Öppna: ETH (blankat, Dubbelbotten/-topp), AVAX (blankat, Dubbelbotten/-topp), WIF (blankat, Utbrott med volym), DOGE (blankat, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym +0,6 % (152 st), Dubbelbotten/-topp −0,4 % (49 st), Trendstruktur + rekyl +0,5 % (79 st)
 
-**Bot 7 – myntjägaren: har 6 597 kr** – har förlorat 98 812 kr totalt (−93,7 %)  
-Senaste dygnet: −65 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
-Bästa lott just nu: AGC (bsc) 1.68x
+**Bot 7 – myntjägaren: har 6 618 kr** – har förlorat 98 791 kr totalt (−93,7 %)  
+Senaste dygnet: −15 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+Bästa lott just nu: AGC (bsc) 1.70x
 
 **Bot 8 – kopieraren: har 10 108 kr** – har förlorat 95 301 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
@@ -51,7 +51,7 @@ Senaste dygnet: +0 kr · öppna: 0 · försäljningar: 1725
 Resultat per trader: Pain +0,9 %, Yugi −8,8 %, Decu −11,2 %, Cupsey −13,4 %, Trunoest −14,6 %, Theo −17,9 %, West −19,3 %, Kadenox −21,3 %, Cented −24,7 %, Kev −35,1 %
 
 **Bot 9 – nyhetsjägaren: har 104 591 kr** – har förlorat 818 kr totalt (−0,8 %)  
-Senaste dygnet: −50 kr · öppna: inga – väntar på rätt nyhet  
+Senaste dygnet: −42 kr · öppna: inga – väntar på rätt nyhet  
 Senaste köpnyhet: Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch
 
 <sub>1 dollar = 10.54 kr · @PippiLangstrump</sub>
