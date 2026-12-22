@@ -1,13 +1,13 @@
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-22 18:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-22 19:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 058.13 USDT** (+20.58%) |
-| Köp & håll samma tid | -29.64% |
+| Kapital | **12 020.37 USDT** (+20.20%) |
+| Köp & håll samma tid | -29.21% |
 | Avslutade affärer | 120 (48 % vinster) |
 | Snitt per affär | +1.58% |
 | Bästa | +19.12% BNBUSDT |
@@ -17,14 +17,14 @@ Rädsla/girighet: **12** (Extreme Fear)
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| BTCUSDT | Kort | 1 008.50 | +0.30% |
-| PEPEUSDT | Lång | 406.99 | +3.41% |
-| SHIBUSDT | Kort | 1 140.51 | +1.51% |
-| ADAUSDT | Kort | 590.52 | +2.33% |
-| BNBUSDT | Kort | 536.27 | -0.32% |
-| BONKUSDT | Kort | 482.87 | +1.53% |
-| DOGEUSDT | Kort | 481.78 | -0.20% |
-| SOLUSDT | Kort | 513.41 | +1.04% |
-| SUIUSDT | Kort | 539.75 | +1.65% |
-| WIFUSDT | Kort | 427.73 | +2.19% |
-| XRPUSDT | Kort | 596.62 | +1.50% |
+| BTCUSDT | Kort | 1 008.50 | +0.02% |
+| PEPEUSDT | Lång | 406.99 | +3.94% |
+| SHIBUSDT | Kort | 1 140.51 | +0.88% |
+| ADAUSDT | Kort | 590.52 | +1.70% |
+| BNBUSDT | Kort | 536.27 | -0.84% |
+| BONKUSDT | Kort | 482.87 | +0.48% |
+| DOGEUSDT | Kort | 481.78 | -1.31% |
+| SOLUSDT | Kort | 513.41 | +0.14% |
+| SUIUSDT | Kort | 539.75 | +1.33% |
+| WIFUSDT | Kort | 427.73 | +1.35% |
+| XRPUSDT | Kort | 596.62 | +1.00% |
