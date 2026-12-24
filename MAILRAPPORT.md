@@ -1,45 +1,45 @@
-## 🕐 Kl 01:00 – 24/12
+## 🕐 Kl 02:00 – 24/12
 <sub>Låtsaspengar · varje bot startade med 105 109 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 553 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 549 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 801 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 532 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 123 239 kr** – har tjänat 18 130 kr totalt (+17,2 %)  
-Senaste dygnet: −107 kr · Affärer idag: 7 · totalt: 132  
+Status: ✅ igång – kollade priserna 3 528 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 123 410 kr** – har tjänat 18 301 kr totalt (+17,4 %)  
+Senaste dygnet: −160 kr · Affärer idag: 4 · totalt: 136  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 310 kr  
-Äger/blankar: PEPE (köpt), SHIB (blankat), SUI (blankat), WIF (blankat), XRP (blankat)
+Äger/blankar: PEPE (köpt), SHIB (blankat), SUI (blankat), WIF (blankat), XRP (blankat), ADA (blankat), BNB (blankat), BTC (blankat), SOL (blankat)
 
 
-**Bot 3 – samlar funding (neutral): har 101 918 kr** – har förlorat 3 191 kr totalt (−3,0 %)  
-Senaste dygnet: −111 kr · Affärer idag: 4 · totalt: 54 · Insamlat: +175 kr  
-Bästa just nu: LINK −0,1 % = −20 kr  
-Sämsta just nu: BNB −0,1 % = −31 kr  
-Samlar på: LINK, WIF, SOL, BNB
+**Bot 3 – samlar funding (neutral): har 101 859 kr** – har förlorat 3 250 kr totalt (−3,1 %)  
+Senaste dygnet: −47 kr · Affärer idag: 2 · totalt: 55 · Insamlat: +179 kr  
+Bästa just nu: LINK −0,1 % = −19 kr  
+Sämsta just nu: XRP −0,1 % = −32 kr  
+Samlar på: LINK, WIF, SOL, XRP
 
-**Bot 4 – daytradern: har 55 343 kr** – har förlorat 49 766 kr totalt (−47,3 %)  
-Senaste dygnet: −1 970 kr · Affärer senaste timmen: 1 · idag: 39 · totalt: 1560 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 54 987 kr** – har förlorat 50 122 kr totalt (−47,7 %)  
+Senaste dygnet: −2 983 kr · Affärer senaste timmen: 3 · idag: 3 · totalt: 1563 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 370 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: WIF (köpt)
+Öppna just nu: ADA (blankat), SUI (blankat)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 101 344 kr** – har förlorat 3 765 kr totalt (−3,6 %)  
-Senaste dygnet: −844 kr · Fördelning: Bot 1 21 %, Bot 2 20 %, Bot 3 21 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-24
+**Bot 5 – lagledaren (fördelar mellan de andra): har 101 171 kr** – har förlorat 3 938 kr totalt (−3,7 %)  
+Senaste dygnet: −1 133 kr · Fördelning: Bot 1 21 %, Bot 2 20 %, Bot 3 21 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-24
 
-**Bot 6 – mönsterläsaren: har 95 564 kr** – har förlorat 9 545 kr totalt (−9,1 %)  
-Senaste dygnet: −530 kr · öppna: 4 · avslutade: 306  
+**Bot 6 – mönsterläsaren: har 95 253 kr** – har förlorat 9 856 kr totalt (−9,4 %)  
+Senaste dygnet: −532 kr · öppna: 4 · avslutade: 306  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 066 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 652 kr  
 Öppna: ADA (köpt, Dubbelbotten/-topp), BNB (köpt, Dubbelbotten/-topp), XRP (köpt, Dubbelbotten/-topp), SUI (köpt, Dubbelbotten/-topp)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,2 % (167 st), Dubbelbotten/-topp +0,1 % (55 st), Trendstruktur + rekyl −1,3 % (84 st)
 
-**Bot 7 – myntjägaren: har 6 690 kr** – har förlorat 98 419 kr totalt (−93,6 %)  
-Senaste dygnet: +111 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 6 697 kr** – har förlorat 98 412 kr totalt (−93,6 %)  
+Senaste dygnet: +102 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: AGC (bsc) 1.70x
 
 **Bot 8 – kopieraren: har 10 079 kr** – har förlorat 95 030 kr totalt (−90,4 %)  
