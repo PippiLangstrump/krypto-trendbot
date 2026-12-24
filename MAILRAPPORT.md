@@ -1,46 +1,46 @@
-## 🕐 Kl 09:00 – 24/12
+## 🕐 Kl 10:00 – 24/12
 <sub>Låtsaspengar · varje bot startade med 105 109 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 551 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 536 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 801 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 530 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 122 822 kr** – har tjänat 17 713 kr totalt (+16,9 %)  
-Senaste dygnet: −637 kr · Affärer idag: 4 · totalt: 136  
+Status: ✅ igång – kollade priserna 3 516 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 122 450 kr** – har tjänat 17 341 kr totalt (+16,5 %)  
+Senaste dygnet: −952 kr · Affärer idag: 4 · totalt: 136  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 310 kr  
 Äger/blankar: PEPE (köpt), SHIB (blankat), SUI (blankat), WIF (blankat), XRP (blankat), ADA (blankat), BNB (blankat), BTC (blankat), SOL (blankat)
 
 
-**Bot 3 – samlar funding (neutral): har 101 860 kr** – har förlorat 3 249 kr totalt (−3,1 %)  
-Senaste dygnet: −49 kr · Affärer idag: 2 · totalt: 55 · Insamlat: +180 kr  
-Bästa just nu: LINK −0,1 % = −19 kr  
-Sämsta just nu: XRP −0,1 % = −32 kr  
+**Bot 3 – samlar funding (neutral): har 101 864 kr** – har förlorat 3 245 kr totalt (−3,1 %)  
+Senaste dygnet: −48 kr · Affärer idag: 2 · totalt: 55 · Insamlat: +184 kr  
+Bästa just nu: LINK −0,1 % = −18 kr  
+Sämsta just nu: XRP −0,1 % = −30 kr  
 Samlar på: LINK, WIF, SOL, XRP
 
-**Bot 4 – daytradern: har 54 015 kr** – har förlorat 51 094 kr totalt (−48,6 %)  
-Senaste dygnet: −3 346 kr · Affärer senaste timmen: 0 · idag: 12 · totalt: 1572 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 54 388 kr** – har förlorat 50 721 kr totalt (−48,3 %)  
+Senaste dygnet: −2 819 kr · Affärer senaste timmen: 1 · idag: 11 · totalt: 1571 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 370 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: BONK (köpt)
+Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 101 049 kr** – har förlorat 4 060 kr totalt (−3,9 %)  
-Senaste dygnet: −1 174 kr · Fördelning: Bot 1 21 %, Bot 2 20 %, Bot 3 21 %, Bot 4 18 %, Bot 6 20 % · nästa omfördelning 2026-12-24
+**Bot 5 – lagledaren (fördelar mellan de andra): har 101 277 kr** – har förlorat 3 832 kr totalt (−3,6 %)  
+Senaste dygnet: −859 kr · Fördelning: Bot 1 21 %, Bot 2 20 %, Bot 3 21 %, Bot 4 19 %, Bot 6 21 % · nästa omfördelning 2026-12-24
 
-**Bot 6 – mönsterläsaren: har 96 697 kr** – har förlorat 8 412 kr totalt (−8,0 %)  
-Senaste dygnet: +360 kr · öppna: 4 · avslutade: 306  
+**Bot 6 – mönsterläsaren: har 97 438 kr** – har förlorat 7 671 kr totalt (−7,3 %)  
+Senaste dygnet: +1 229 kr · öppna: 3 · avslutade: 307  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 066 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 652 kr  
-Öppna: ADA (köpt, Dubbelbotten/-topp), BNB (köpt, Dubbelbotten/-topp), XRP (köpt, Dubbelbotten/-topp), SUI (köpt, Dubbelbotten/-topp)  
-Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,2 % (167 st), Dubbelbotten/-topp +0,1 % (55 st), Trendstruktur + rekyl −1,3 % (84 st)
+Öppna: ADA (köpt, Dubbelbotten/-topp), XRP (köpt, Dubbelbotten/-topp), SUI (köpt, Dubbelbotten/-topp)  
+Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,2 % (167 st), Dubbelbotten/-topp +0,4 % (56 st), Trendstruktur + rekyl −1,3 % (84 st)
 
-**Bot 7 – myntjägaren: har 6 717 kr** – har förlorat 98 392 kr totalt (−93,6 %)  
-Senaste dygnet: +39 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
-Bästa lott just nu: ANTc (base) 1.68x
+**Bot 7 – myntjägaren: har 6 733 kr** – har förlorat 98 376 kr totalt (−93,6 %)  
+Senaste dygnet: +98 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+Bästa lott just nu: AGC (bsc) 1.70x
 
 **Bot 8 – kopieraren: har 10 079 kr** – har förlorat 95 030 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
