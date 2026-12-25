@@ -1,4 +1,4 @@
-## 🕐 Kl 19:00 – 25/12
+## 🕐 Kl 20:00 – 25/12
 <sub>Låtsaspengar · varje bot startade med 105 077 kr</sub>
 
 Status: ✅ igång – kollade priserna 3 549 gånger senaste körningen  
@@ -8,9 +8,9 @@ Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 529 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 528 gånger senaste körningen  
 **Bot 2 – köper och blankar: har 121 968 kr** – har tjänat 16 891 kr totalt (+16,1 %)  
-Senaste dygnet: +204 kr · Affärer idag: 7 · totalt: 136  
+Senaste dygnet: −421 kr · Affärer idag: 7 · totalt: 136  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 309 kr  
 Äger/blankar: PEPE (köpt), SHIB (blankat)
@@ -28,18 +28,18 @@ Bästa affär: BONK (blankat) +6,9 % = +1 369 kr
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
 Öppna just nu: inga
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 100 939 kr** – har förlorat 4 138 kr totalt (−3,9 %)  
-Senaste dygnet: +99 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 100 959 kr** – har förlorat 4 118 kr totalt (−3,9 %)  
+Senaste dygnet: +81 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 96 927 kr** – har förlorat 8 150 kr totalt (−7,8 %)  
-Senaste dygnet: −990 kr · öppna: 2 · avslutade: 318  
+**Bot 6 – mönsterläsaren: har 97 023 kr** – har förlorat 8 054 kr totalt (−7,7 %)  
+Senaste dygnet: −26 kr · öppna: 3 · avslutade: 318  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 065 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 651 kr  
-Öppna: LINK (köpt, Trendstruktur + rekyl), XRP (köpt, Trendstruktur + rekyl)  
+Öppna: LINK (köpt, Trendstruktur + rekyl), XRP (köpt, Trendstruktur + rekyl), BTC (köpt, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,6 % (171 st), Dubbelbotten/-topp +1,2 % (60 st), Trendstruktur + rekyl +0,3 % (87 st)
 
-**Bot 7 – myntjägaren: har 6 539 kr** – har förlorat 98 538 kr totalt (−93,8 %)  
-Senaste dygnet: −195 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 6 484 kr** – har förlorat 98 593 kr totalt (−93,8 %)  
+Senaste dygnet: −253 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.69x
 
 **Bot 8 – kopieraren: har 10 076 kr** – har förlorat 95 001 kr totalt (−90,4 %)  
