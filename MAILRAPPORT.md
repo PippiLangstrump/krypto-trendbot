@@ -1,21 +1,21 @@
-## 🕐 Kl 03:00 – 25/12
+## 🕐 Kl 04:00 – 25/12
 <sub>Låtsaspengar · varje bot startade med 105 077 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 547 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 545 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 769 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 525 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 121 882 kr** – har tjänat 16 805 kr totalt (+16,0 %)  
-Senaste dygnet: −1 345 kr · Affärer idag: 7 · totalt: 136  
+Status: ✅ igång – kollade priserna 3 521 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 121 864 kr** – har tjänat 16 787 kr totalt (+16,0 %)  
+Senaste dygnet: −1 385 kr · Affärer idag: 7 · totalt: 136  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 309 kr  
 Äger/blankar: PEPE (köpt), SHIB (blankat)
 
-⚠️ **Social vakt aktiv** – minskad risk till 08:00: Trump: I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while  
+⚠️ **Social vakt aktiv** – minskad risk till 07:10: Trump: I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while  
 
 **Bot 3 – samlar funding (neutral): har 101 777 kr** – har förlorat 3 300 kr totalt (−3,1 %)  
 Senaste dygnet: −52 kr · Affärer idag: 2 · totalt: 56 · Insamlat: +191 kr  
@@ -23,25 +23,25 @@ Bästa just nu: LINK −0,1 % = −16 kr
 Sämsta just nu: ADA −0,1 % = −32 kr  
 Samlar på: LINK, WIF, XRP, ADA
 
-**Bot 4 – daytradern: har 54 521 kr** – har förlorat 50 556 kr totalt (−48,1 %)  
-Senaste dygnet: −99 kr · Affärer senaste timmen: 1 · idag: 1 · totalt: 1577 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 54 444 kr** – har förlorat 50 633 kr totalt (−48,2 %)  
+Senaste dygnet: −34 kr · Affärer senaste timmen: 1 · idag: 1 · totalt: 1577 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 369 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: SHIB (köpt), XRP (köpt), PEPE (köpt)
+Öppna just nu: WIF (köpt), SHIB (köpt), PEPE (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 101 096 kr** – har förlorat 3 981 kr totalt (−3,8 %)  
-Senaste dygnet: +20 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 101 036 kr** – har förlorat 4 041 kr totalt (−3,8 %)  
+Senaste dygnet: +27 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 97 807 kr** – har förlorat 7 270 kr totalt (−6,9 %)  
-Senaste dygnet: +2 169 kr · öppna: 4 · avslutade: 312  
+**Bot 6 – mönsterläsaren: har 97 673 kr** – har förlorat 7 404 kr totalt (−7,0 %)  
+Senaste dygnet: +2 188 kr · öppna: 4 · avslutade: 312  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 065 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 651 kr  
 Öppna: ADA (köpt, Dubbelbotten/-topp), SOL (köpt, Trendstruktur + rekyl), LINK (köpt, Trendstruktur + rekyl), SUI (köpt, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,3 % (169 st), Dubbelbotten/-topp +1,3 % (58 st), Trendstruktur + rekyl −1,3 % (85 st)
 
-**Bot 7 – myntjägaren: har 6 752 kr** – har förlorat 98 325 kr totalt (−93,6 %)  
-Senaste dygnet: +70 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
-Bästa lott just nu: AGC (bsc) 1.71x
+**Bot 7 – myntjägaren: har 6 714 kr** – har förlorat 98 363 kr totalt (−93,6 %)  
+Senaste dygnet: +27 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+Bästa lott just nu: ANTc (base) 1.69x
 
 **Bot 8 – kopieraren: har 10 076 kr** – har förlorat 95 001 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
