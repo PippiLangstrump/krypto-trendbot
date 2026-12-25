@@ -1,46 +1,46 @@
-## 🕐 Kl 07:00 – 25/12
+## 🕐 Kl 08:00 – 25/12
 <sub>Låtsaspengar · varje bot startade med 105 077 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 546 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 549 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 769 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 526 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 121 863 kr** – har tjänat 16 786 kr totalt (+16,0 %)  
-Senaste dygnet: −1 034 kr · Affärer idag: 7 · totalt: 136  
+Status: ✅ igång – kollade priserna 3 529 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 121 892 kr** – har tjänat 16 815 kr totalt (+16,0 %)  
+Senaste dygnet: −1 050 kr · Affärer idag: 7 · totalt: 136  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 309 kr  
 Äger/blankar: PEPE (köpt), SHIB (blankat)
 
 ⚠️ **Social vakt aktiv** – minskad risk till 08:00: Trump: I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while  
 
-**Bot 3 – samlar funding (neutral): har 101 777 kr** – har förlorat 3 300 kr totalt (−3,1 %)  
-Senaste dygnet: −52 kr · Affärer idag: 2 · totalt: 56 · Insamlat: +192 kr  
+**Bot 3 – samlar funding (neutral): har 101 780 kr** – har förlorat 3 297 kr totalt (−3,1 %)  
+Senaste dygnet: −49 kr · Affärer idag: 2 · totalt: 56 · Insamlat: +194 kr  
 Bästa just nu: LINK −0,1 % = −16 kr  
 Sämsta just nu: ADA −0,1 % = −32 kr  
 Samlar på: LINK, WIF, XRP, ADA
 
-**Bot 4 – daytradern: har 54 358 kr** – har förlorat 50 719 kr totalt (−48,3 %)  
-Senaste dygnet: +304 kr · Affärer senaste timmen: 1 · idag: 5 · totalt: 1581 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 54 335 kr** – har förlorat 50 742 kr totalt (−48,3 %)  
+Senaste dygnet: +281 kr · Affärer senaste timmen: 2 · idag: 7 · totalt: 1583 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 369 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: ADA (köpt), BTC (köpt), WIF (köpt), LINK (köpt)
+Öppna just nu: BTC (köpt), LINK (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 101 054 kr** – har förlorat 4 023 kr totalt (−3,8 %)  
-Senaste dygnet: +74 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 101 043 kr** – har förlorat 4 034 kr totalt (−3,8 %)  
+Senaste dygnet: −27 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 97 913 kr** – har förlorat 7 164 kr totalt (−6,8 %)  
-Senaste dygnet: +1 599 kr · öppna: 3 · avslutade: 313  
+**Bot 6 – mönsterläsaren: har 97 877 kr** – har förlorat 7 200 kr totalt (−6,9 %)  
+Senaste dygnet: +1 697 kr · öppna: 3 · avslutade: 313  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 065 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 651 kr  
 Öppna: SOL (köpt, Trendstruktur + rekyl), LINK (köpt, Trendstruktur + rekyl), SUI (köpt, Trendstruktur + rekyl)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,3 % (169 st), Dubbelbotten/-topp +1,8 % (59 st), Trendstruktur + rekyl −1,3 % (85 st)
 
-**Bot 7 – myntjägaren: har 6 685 kr** – har förlorat 98 392 kr totalt (−93,6 %)  
-Senaste dygnet: +70 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 6 625 kr** – har förlorat 98 452 kr totalt (−93,7 %)  
+Senaste dygnet: −22 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.69x
 
 **Bot 8 – kopieraren: har 10 076 kr** – har förlorat 95 001 kr totalt (−90,4 %)  

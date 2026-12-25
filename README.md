@@ -6,14 +6,14 @@ Detaljerade rapporter: trend_rapport_live.html och trend_rapport_live_langkort.h
 
 ## Trendbot (bara lång)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-25 05:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-25 06:59 (UTC)
 
 ![Kapital över tid](graf_lang.svg)
 
 | | |
 |---|---|
 | Kapital | **9 970.68 USDT** (-0.29%) |
-| Köp & håll samma tid | -25.15% |
+| Köp & håll samma tid | -25.20% |
 | Avslutade affärer | 1 (0 % vinster) |
 | Snitt per affär | -2.76% |
 | Bästa | -2.76% PEPEUSDT |
@@ -27,14 +27,14 @@ Rädsla/girighet: **15** (Extreme Fear)
 
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-25 05:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-25 06:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **11 600.28 USDT** (+16.00%) |
-| Köp & håll samma tid | -25.13% |
+| Kapital | **11 599.20 USDT** (+15.99%) |
+| Köp & håll samma tid | -25.17% |
 | Avslutade affärer | 134 (43 % vinster) |
 | Snitt per affär | +0.91% |
 | Bästa | +19.12% BNBUSDT |
@@ -44,5 +44,5 @@ Rädsla/girighet: **15** (Extreme Fear)
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| PEPEUSDT | Lång | 406.99 | +4.20% |
+| PEPEUSDT | Lång | 406.99 | +3.94% |
 | SHIBUSDT | Kort | 525.66 | -2.59% |
