@@ -1,13 +1,13 @@
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-26 21:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2026-12-26 22:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **11 674.24 USDT** (+16.74%) |
-| Köp & håll samma tid | -26.86% |
+| Kapital | **11 671.28 USDT** (+16.71%) |
+| Köp & håll samma tid | -26.83% |
 | Avslutade affärer | 135 (43 % vinster) |
 | Snitt per affär | +0.95% |
 | Bästa | +19.12% BNBUSDT |
@@ -18,6 +18,6 @@ Rädsla/girighet: **15** (Extreme Fear)
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
 | SHIBUSDT | Kort | 1 069.84 | +0.57% |
-| ADAUSDT | Kort | 562.07 | +2.64% |
-| AVAXUSDT | Kort | 615.79 | +3.13% |
-| SUIUSDT | Kort | 530.96 | +3.27% |
+| ADAUSDT | Kort | 562.07 | +2.48% |
+| AVAXUSDT | Kort | 615.79 | +2.99% |
+| SUIUSDT | Kort | 530.96 | +3.03% |
