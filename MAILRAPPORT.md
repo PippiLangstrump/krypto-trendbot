@@ -1,45 +1,45 @@
-## 🕐 Kl 01:00 – 27/12
+## 🕐 Kl 02:00 – 27/12
 <sub>Låtsaspengar · varje bot startade med 105 077 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 551 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 535 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 769 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 530 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 122 611 kr** – har tjänat 17 534 kr totalt (+16,7 %)  
-Senaste dygnet: +655 kr · Affärer idag: 4 · totalt: 139  
+Status: ✅ igång – kollade priserna 3 515 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 122 840 kr** – har tjänat 17 763 kr totalt (+16,9 %)  
+Senaste dygnet: +852 kr · Affärer idag: 6 · totalt: 145  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 309 kr  
-Äger/blankar: SHIB (blankat), ADA (blankat), AVAX (blankat), SUI (blankat)
+Äger/blankar: SHIB (blankat), ADA (blankat), AVAX (blankat), SUI (blankat), BONK (blankat), DOGE (blankat), FLOKI (blankat), LINK (blankat), SOL (blankat), WIF (blankat)
 
 
-**Bot 3 – samlar funding (neutral): har 101 802 kr** – har förlorat 3 275 kr totalt (−3,1 %)  
-Senaste dygnet: +9 kr · Affärer idag: 0 · totalt: 56 · Insamlat: +217 kr  
-Bästa just nu: LINK −0,0 % = −11 kr  
-Sämsta just nu: ADA −0,1 % = −26 kr  
-Samlar på: LINK, WIF, XRP, ADA
+**Bot 3 – samlar funding (neutral): har 101 708 kr** – har förlorat 3 369 kr totalt (−3,2 %)  
+Senaste dygnet: −88 kr · Affärer idag: 3 · totalt: 57 · Insamlat: +218 kr  
+Bästa just nu: WIF −0,0 % = −10 kr  
+Sämsta just nu: FLOKI −0,1 % = −32 kr  
+Samlar på: LINK, WIF, FLOKI
 
-**Bot 4 – daytradern: har 53 261 kr** – har förlorat 51 816 kr totalt (−49,3 %)  
-Senaste dygnet: −1 239 kr · Affärer senaste timmen: 0 · idag: 21 · totalt: 1606 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 53 314 kr** – har förlorat 51 763 kr totalt (−49,3 %)  
+Senaste dygnet: −1 178 kr · Affärer senaste timmen: 0 · idag: 0 · totalt: 1606 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 369 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: SOL (blankat)
+Öppna just nu: SOL (blankat), SUI (blankat)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 100 180 kr** – har förlorat 4 897 kr totalt (−4,7 %)  
-Senaste dygnet: −850 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 100 285 kr** – har förlorat 4 792 kr totalt (−4,6 %)  
+Senaste dygnet: −638 kr · Fördelning: Bot 1 20 %, Bot 2 20 %, Bot 3 20 %, Bot 4 20 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 95 043 kr** – har förlorat 10 034 kr totalt (−9,5 %)  
-Senaste dygnet: −2 409 kr · öppna: 4 · avslutade: 325  
+**Bot 6 – mönsterläsaren: har 95 361 kr** – har förlorat 9 716 kr totalt (−9,2 %)  
+Senaste dygnet: −2 024 kr · öppna: 4 · avslutade: 325  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 065 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 651 kr  
 Öppna: XRP (blankat, Dubbelbotten/-topp), BTC (blankat, Trendstruktur + rekyl), FLOKI (blankat, Trendstruktur + rekyl), PEPE (blankat, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,5 % (172 st), Dubbelbotten/-topp +0,0 % (63 st), Trendstruktur + rekyl −0,6 % (90 st)
 
-**Bot 7 – myntjägaren: har 6 355 kr** – har förlorat 98 722 kr totalt (−94,0 %)  
-Senaste dygnet: −138 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 6 362 kr** – har förlorat 98 715 kr totalt (−93,9 %)  
+Senaste dygnet: −148 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.69x
 
 **Bot 8 – kopieraren: har 10 076 kr** – har förlorat 95 001 kr totalt (−90,4 %)  
