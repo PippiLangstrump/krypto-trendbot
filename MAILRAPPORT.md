@@ -1,46 +1,45 @@
-## 🕐 Kl 05:00 – 28/12
+## 🕐 Kl 06:00 – 28/12
 <sub>Låtsaspengar · varje bot startade med 105 077 kr</sub>
 
-Status: ✅ igång – kollade priserna 3 550 gånger senaste körningen  
+Status: ✅ igång – kollade priserna 3 534 gånger senaste körningen  
 **Bot 1 – köper bara: har 104 769 kr** – har förlorat 308 kr totalt (−0,3 %)  
 Senaste dygnet: +0 kr · Affärer idag: 0 · totalt: 1  
 Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −308 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 529 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 123 757 kr** – har tjänat 18 680 kr totalt (+17,8 %)  
-Senaste dygnet: +696 kr · Affärer idag: 3 · totalt: 147  
+Status: ✅ igång – kollade priserna 3 513 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 123 896 kr** – har tjänat 18 819 kr totalt (+17,9 %)  
+Senaste dygnet: +888 kr · Affärer idag: 3 · totalt: 147  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 059 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 309 kr  
 Äger/blankar: SHIB (blankat), ADA (blankat), AVAX (blankat), SUI (blankat), BONK (blankat), DOGE (blankat), FLOKI (blankat), LINK (blankat), WIF (blankat)
 
-⚠️ **Social vakt aktiv** – minskad risk till 05:00: Trump: I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damag  
 
-**Bot 3 – samlar funding (neutral): har 101 619 kr** – har förlorat 3 458 kr totalt (−3,3 %)  
-Senaste dygnet: −89 kr · Affärer idag: 3 · totalt: 58 · Insamlat: +224 kr  
-Bästa just nu: WIF −0,0 % = −7 kr  
+**Bot 3 – samlar funding (neutral): har 101 620 kr** – har förlorat 3 457 kr totalt (−3,3 %)  
+Senaste dygnet: −89 kr · Affärer idag: 3 · totalt: 58 · Insamlat: +225 kr  
+Bästa just nu: WIF −0,0 % = −6 kr  
 Sämsta just nu: BONK −0,1 % = −32 kr  
 Samlar på: WIF, BONK
 
-**Bot 4 – daytradern: har 51 527 kr** – har förlorat 53 550 kr totalt (−51,0 %)  
-Senaste dygnet: −1 817 kr · Affärer senaste timmen: 2 · idag: 2 · totalt: 1625 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 51 330 kr** – har förlorat 53 747 kr totalt (−51,2 %)  
+Senaste dygnet: −1 905 kr · Affärer senaste timmen: 1 · idag: 3 · totalt: 1626 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 369 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −582 kr  
-Öppna just nu: PEPE (blankat), WIF (blankat)
+Öppna just nu: WIF (blankat), BTC (blankat), LINK (blankat), SUI (blankat)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 99 542 kr** – har förlorat 5 535 kr totalt (−5,3 %)  
-Senaste dygnet: −826 kr · Fördelning: Bot 1 20 %, Bot 2 21 %, Bot 3 20 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 99 524 kr** – har förlorat 5 553 kr totalt (−5,3 %)  
+Senaste dygnet: −800 kr · Fördelning: Bot 1 20 %, Bot 2 21 %, Bot 3 20 %, Bot 4 19 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 94 340 kr** – har förlorat 10 737 kr totalt (−10,2 %)  
-Senaste dygnet: −1 190 kr · öppna: 4 · avslutade: 336  
+**Bot 6 – mönsterläsaren: har 94 500 kr** – har förlorat 10 577 kr totalt (−10,1 %)  
+Senaste dygnet: −1 069 kr · öppna: 4 · avslutade: 336  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 065 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 651 kr  
 Öppna: ADA (blankat, Dubbelbotten/-topp), LINK (blankat, Dubbelbotten/-topp), XRP (blankat, Utbrott med volym), SHIB (blankat, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym −1,5 % (174 st), Dubbelbotten/-topp −0,1 % (68 st), Trendstruktur + rekyl −0,7 % (94 st)
 
-**Bot 7 – myntjägaren: har 6 134 kr** – har förlorat 98 943 kr totalt (−94,2 %)  
-Senaste dygnet: −239 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
+**Bot 7 – myntjägaren: har 6 136 kr** – har förlorat 98 941 kr totalt (−94,2 %)  
+Senaste dygnet: −245 kr · lotter: 2 · månbiljetter (2x+): 1 · försäljningar: 162  
 Bästa lott just nu: ANTc (base) 1.68x
 
 **Bot 8 – kopieraren: har 10 076 kr** – har förlorat 95 001 kr totalt (−90,4 %)  
