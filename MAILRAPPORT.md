@@ -1,4 +1,4 @@
-## 🕐 Kl 15:00 – 30/12
+## 🕐 Kl 16:00 – 30/12
 <sub>Låtsaspengar · varje bot startade med 105 402 kr</sub>
 
 Status: ✅ igång – kollade priserna 3 536 gånger senaste körningen  
@@ -8,9 +8,9 @@ Bästa affär hittills: PEPE (köpt, såld) −2,8 % = −309 kr
 Sämsta affär hittills: PEPE (köpt, såld) −2,8 % = −309 kr  
 Äger/blankar: inget – väntar på bättre läge
 
-Status: ✅ igång – kollade priserna 3 515 gånger senaste körningen  
-**Bot 2 – köper och blankar: har 123 691 kr** – har tjänat 18 289 kr totalt (+17,4 %)  
-Senaste dygnet: −1 295 kr · Affärer idag: 3 · totalt: 150  
+Status: ✅ igång – kollade priserna 3 516 gånger senaste körningen  
+**Bot 2 – köper och blankar: har 123 546 kr** – har tjänat 18 144 kr totalt (+17,2 %)  
+Senaste dygnet: −1 380 kr · Affärer idag: 3 · totalt: 150  
 Bästa affär hittills: BNB (blankat, såld) +19,1 % = +2 065 kr  
 Sämsta affär hittills: XRP (blankat, såld) −12,8 % = −1 313 kr  
 Äger/blankar: SHIB (blankat), ADA (blankat), AVAX (blankat), SUI (blankat), BONK (blankat), DOGE (blankat), FLOKI (blankat), LINK (blankat), BNB (blankat), ETH (blankat), XRP (blankat)
@@ -22,25 +22,25 @@ Bästa just nu: WIF +0,0 % = +3 kr
 Sämsta just nu: SOL −0,1 % = −31 kr  
 Samlar på: WIF, DOGE, SOL, FLOKI
 
-**Bot 4 – daytradern: har 47 674 kr** – har förlorat 57 728 kr totalt (−54,8 %)  
-Senaste dygnet: −1 623 kr · Affärer senaste timmen: 1 · idag: 22 · totalt: 1693 · vinstandel: 41 %  
+**Bot 4 – daytradern: har 47 701 kr** – har förlorat 57 701 kr totalt (−54,7 %)  
+Senaste dygnet: −1 596 kr · Affärer senaste timmen: 3 · idag: 25 · totalt: 1696 · vinstandel: 41 %  
 Bästa affär: BONK (blankat) +6,9 % = +1 374 kr  
 Sämsta affär: PEPE (köpt) −1,8 % = −584 kr  
-Öppna just nu: FLOKI (köpt), PEPE (köpt), LINK (blankat), WIF (köpt)
+Öppna just nu: PEPE (köpt)
 
-**Bot 5 – lagledaren (fördelar mellan de andra): har 98 231 kr** – har förlorat 7 171 kr totalt (−6,8 %)  
-Senaste dygnet: −909 kr · Fördelning: Bot 1 21 %, Bot 2 21 %, Bot 3 21 %, Bot 4 18 %, Bot 6 20 % · nästa omfördelning 2026-12-31
+**Bot 5 – lagledaren (fördelar mellan de andra): har 98 260 kr** – har förlorat 7 142 kr totalt (−6,8 %)  
+Senaste dygnet: −861 kr · Fördelning: Bot 1 21 %, Bot 2 21 %, Bot 3 21 %, Bot 4 18 %, Bot 6 20 % · nästa omfördelning 2026-12-31
 
-**Bot 6 – mönsterläsaren: har 94 508 kr** – har förlorat 10 894 kr totalt (−10,3 %)  
-Senaste dygnet: −464 kr · öppna: 4 · avslutade: 348  
+**Bot 6 – mönsterläsaren: har 94 720 kr** – har förlorat 10 682 kr totalt (−10,1 %)  
+Senaste dygnet: −286 kr · öppna: 4 · avslutade: 348  
 Bästa affär: ETH (Utbrott med volym) +7,5 % = +3 075 kr  
 Sämsta affär: WIF (Trendstruktur + rekyl) −6,3 % = −2 659 kr  
 Öppna: XRP (blankat, Utbrott med volym), PEPE (köpt, Utbrott med volym), WIF (köpt, Utbrott med volym), BONK (köpt, Utbrott med volym)  
 Mönstrens betyg (lärt sig hittills): Utbrott med volym +0,2 % (181 st), Dubbelbotten/-topp +0,2 % (72 st), Trendstruktur + rekyl −0,2 % (95 st)
 
-**Bot 7 – myntjägaren: har 4 877 kr** – har förlorat 100 525 kr totalt (−95,4 %)  
-Senaste dygnet: −1 174 kr · lotter: 1 · månbiljetter (2x+): 0 · försäljningar: 164  
-Bästa lott just nu: ANTc (base) 1.64x
+**Bot 7 – myntjägaren: har 4 885 kr** – har förlorat 100 517 kr totalt (−95,4 %)  
+Senaste dygnet: −1 311 kr · lotter: 1 · månbiljetter (2x+): 0 · försäljningar: 164  
+Bästa lott just nu: ANTc (base) 1.65x
 
 **Bot 8 – kopieraren: har 10 107 kr** – har förlorat 95 295 kr totalt (−90,4 %)  
 Senaste dygnet: +0 kr · öppna: 5 · försäljningar: 1141  
