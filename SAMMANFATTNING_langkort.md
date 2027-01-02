@@ -1,13 +1,13 @@
 ## Trendbot (lång + kort)
 
-Igång sedan 2026-11-11 22:05 · uppdaterad 2027-01-02 04:59 (UTC)
+Igång sedan 2026-11-11 22:05 · uppdaterad 2027-01-02 05:59 (UTC)
 
 ![Kapital över tid](graf_langkort.svg)
 
 | | |
 |---|---|
-| Kapital | **12 171.03 USDT** (+21.71%) |
-| Köp & håll samma tid | -31.98% |
+| Kapital | **12 196.78 USDT** (+21.97%) |
+| Köp & håll samma tid | -32.35% |
 | Avslutade affärer | 152 (47 % vinster) |
 | Snitt per affär | +1.05% |
 | Bästa | +19.12% BNBUSDT |
@@ -17,14 +17,14 @@ Rädsla/girighet: **12** (Extreme Fear)
 
 | Position | Sida | Insats | Resultat |
 |---|---|---|---|
-| SHIBUSDT | Kort | 615.29 | +7.07% |
-| ADAUSDT | Kort | 303.36 | +5.69% |
-| AVAXUSDT | Kort | 669.63 | +6.39% |
-| SUIUSDT | Kort | 579.65 | +6.72% |
-| DOGEUSDT | Kort | 445.23 | +10.25% |
-| FLOKIUSDT | Kort | 287.25 | +9.08% |
-| LINKUSDT | Kort | 628.34 | +6.22% |
-| XRPUSDT | Kort | 579.39 | +3.12% |
-| BONKUSDT | Kort | 259.89 | +5.24% |
-| PEPEUSDT | Kort | 392.92 | +7.46% |
-| WIFUSDT | Kort | 446.71 | +5.60% |
+| SHIBUSDT | Kort | 615.29 | +7.71% |
+| ADAUSDT | Kort | 303.36 | +6.56% |
+| AVAXUSDT | Kort | 669.63 | +6.46% |
+| SUIUSDT | Kort | 579.65 | +7.41% |
+| DOGEUSDT | Kort | 445.23 | +10.43% |
+| FLOKIUSDT | Kort | 287.25 | +9.75% |
+| LINKUSDT | Kort | 628.34 | +6.61% |
+| XRPUSDT | Kort | 579.39 | +3.46% |
+| BONKUSDT | Kort | 259.89 | +6.30% |
+| PEPEUSDT | Kort | 392.92 | +8.00% |
+| WIFUSDT | Kort | 446.71 | +6.21% |
